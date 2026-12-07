@@ -13,5 +13,7 @@
     <!-- Un module Maven par micro-service (ajoutes au fur et a mesure) -->
     <modules>
         <module>discovery-service</module>
+        <module>config-service</module>
+        <module>beneficiary-service</module>
     </modules>
 </project>
