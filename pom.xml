@@ -17,5 +17,6 @@
         <module>beneficiary-service</module>
         <module>transfer-service</module>
         <module>gateway-service</module>
+        <module>chatbot-service</module>
     </modules>
 </project>
