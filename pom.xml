@@ -12,5 +12,6 @@
 
     <!-- Un module Maven par micro-service (ajoutes au fur et a mesure) -->
     <modules>
+        <module>discovery-service</module>
     </modules>
 </project>
